@@ -1,0 +1,86 @@
+# -----------------------------
+# Python Cache & Compiled Files
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dll
+*.dylib
+
+# -----------------------------
+# Virtual Environment Folders
+# -----------------------------
+.venv/
+venv/
+env/
+.conda/
+conda/
+
+# Matplotlib cache
+.matplotlib/
+
+# -----------------------------
+# Jupyter Notebook Stuff
+# -----------------------------
+.ipynb_checkpoints/
+*.ipynb~
+
+# -----------------------------
+# LaTeX / Report Files
+# -----------------------------
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.bbl
+report/*.blg
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/_minted-*/
+report/figures/*.png
+report/figures/*.jpg
+report/figures/*.svg
+report/figures/*.pdf
+
+# -----------------------------
+# OS / Editor Junk
+# -----------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# -----------------------------
+# Logs & Temp
+# -----------------------------
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# -----------------------------
+# Model Checkpoints and Run Artifacts
+# -----------------------------
+*/checkpoints/
+*.ckpt
+*.checkpoint
+
+# -----------------------------
+# Build Artifacts
+# -----------------------------
+build/
+dist/
+*.egg-info/
